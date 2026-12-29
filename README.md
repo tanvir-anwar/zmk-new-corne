@@ -66,6 +66,9 @@ ZMK Studio overrides persist in flash and take priority over the compiled keymap
 **Keyboard won't connect to host computer via Bluetooth:**
 Press `BT_CLR_ALL` (Layer 1, leftmost key on the home row) to clear all host Bluetooth bonds, then re-pair from your computer's Bluetooth settings.
 
+**Keyboard not registering as USB drive in Bootloader mode:**
+Check if the USB cable is actually able to transfer data, or if it's only a power-only cable.
+
 ## Notes
 **This keyboard is not the same as [foostan's Corne](https://github.com/foostan/crkbd). It will not work with standard `corne` firmware.**
 
